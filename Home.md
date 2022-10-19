@@ -31,6 +31,8 @@ dai_geonode/templates/maps/map_embed.html
 
 ### Map view
 
+geonode-mapstore-client/map_embed.html
+
 ```
 {% load static from staticfiles %}
 {% load client_lib_tags %}
